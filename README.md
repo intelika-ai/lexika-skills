@@ -62,9 +62,22 @@ lexika brain setup --remove --agent codex  # takes it out again
 
 What the assistant saves is stored in your Lexika workspace, where you can read, edit and delete it. A Brain in a shared workspace is visible to that workspace's members.
 
+## ChatGPT and Codex plugin
+
+`plugins/lexika` is the Lexika plugin for ChatGPT and Codex. It needs no CLI: it connects Lexika's MCP server and brings the same two skills, written for the server's tools. In Codex:
+
+```sh
+codex plugin marketplace add intelika-ai/lexika-skills
+codex plugin add lexika@lexika
+```
+
 ## Without the CLI
 
 Lexika is also an MCP server, for assistants that cannot run commands: `https://api.lexika.ai/mcp`. The steps for each app are on [lexika.ai/media/mcp](https://lexika.ai/media/mcp).
+
+## Working on this repository
+
+`node scripts/check.mjs` checks the manifests, the skills' frontmatter and the plugin's listing texts. `skills/lexika-generate/references/workflows.md` is shared: after changing it, copy it over the same file under `plugins/lexika/skills/`.
 
 ## Help
 

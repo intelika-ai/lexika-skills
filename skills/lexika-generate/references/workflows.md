@@ -1,8 +1,8 @@
 # Workflows: what the user asks for, and the kind of model that does it
 
-A model's `workflow` (from `lexika model list --json`) says what job it does. Match the request to a workflow first, then pick the model inside it.
+A model's `workflow`, in each row of the model list, says what job it does. Match the request to a workflow first, then pick the model inside it.
 
-## Images (`--kind image`)
+## Images
 
 | The user wants | Workflow | Give it |
 | --- | --- | --- |
@@ -12,7 +12,7 @@ A model's `workflow` (from `lexika model list --json`) says what job it does. Ma
 
 `generate-and-edit` models do both jobs, so they are the safe pick when the request may turn into an edit later.
 
-## Videos (`--kind video`)
+## Videos
 
 | The user wants | Workflow | Give it |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ A model's `workflow` (from `lexika model list --json`) says what job it does. Ma
 
 For a video prompt, describe one continuous shot: the subject, what moves, and the camera. Ask for sound only when the model has a field for it.
 
-## Audio (`--kind audio`)
+## Audio
 
 | The user wants | Workflow | Give it |
 | --- | --- | --- |
