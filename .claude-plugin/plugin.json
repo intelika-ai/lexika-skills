@@ -1,0 +1,20 @@
+{
+  "name": "lexika",
+  "version": "0.1.0",
+  "description": "Make images, videos and audio in Lexika's Media Studio, and keep a Lexika Brain as Claude's long-term memory, through the Lexika CLI.",
+  "author": {
+    "name": "Lexika",
+    "url": "https://lexika.ai"
+  },
+  "homepage": "https://lexika.ai",
+  "repository": "https://github.com/intelika-ai/lexika-skills",
+  "keywords": [
+    "lexika",
+    "image-generation",
+    "video-generation",
+    "text-to-speech",
+    "music",
+    "memory",
+    "long-term-memory"
+  ]
+}

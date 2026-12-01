@@ -1,0 +1,18 @@
+{
+  "description": "Gives each Claude Code session the Lexika memory rule and the current facts of the user's Brain.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact|fork",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/context.mjs\"",
+            "timeout": 20,
+            "statusMessage": "Reading your Lexika Brain"
+          }
+        ]
+      }
+    ]
+  }
+}

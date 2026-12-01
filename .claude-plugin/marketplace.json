@@ -1,0 +1,15 @@
+{
+  "name": "lexika",
+  "owner": {
+    "name": "Lexika",
+    "url": "https://lexika.ai"
+  },
+  "plugins": [
+    {
+      "name": "lexika",
+      "source": "./",
+      "description": "Make images, videos and audio in Lexika's Media Studio, and keep a Lexika Brain as Claude's long-term memory, through the Lexika CLI.",
+      "version": "0.1.0"
+    }
+  ]
+}
