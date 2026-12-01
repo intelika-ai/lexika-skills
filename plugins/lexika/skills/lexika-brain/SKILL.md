@@ -33,7 +33,7 @@ Save when the user states something that will matter in a later chat (a decision
 
 Write each entry so a different assistant understands it months from now with nothing else to read: full names instead of "he" or "this project", the date when timing matters, the reason beside the decision. One subject per entry.
 
-- **A result with `similar_found`:** an entry on this subject is already there, in `existing`. Read it. If the new fact replaces it, save again with `supersedes` set to its `entryId`. If it adds nothing, save nothing. Set `force` only when the user asked to keep both.
+- **A result with `similar_found`:** an entry on this subject is already there, in `existing`. Read it. If the new fact replaces it, call `replace_brain_entry` with its `entryId` and the new title and content. If it adds nothing, save nothing. Save again with `force` only when the user asked to keep both.
 - **`READ_ONLY`:** the user is a member of this workspace. Tell them once that its owner and admins write to its Brains.
 
 Keep out of the Brain: passwords, keys and tokens, other people's personal details, and anything true only today. A Brain in a shared workspace is read by its members.
