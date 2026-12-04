@@ -1,5 +1,8 @@
 {
   "name": "lexika",
+  "metadata": {
+    "description": "Lexika for Claude Code: skills for making images, videos and audio, and a Lexika Brain as long-term memory."
+  },
   "owner": {
     "name": "Lexika",
     "url": "https://lexika.ai"
