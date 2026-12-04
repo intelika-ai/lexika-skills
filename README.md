@@ -82,3 +82,7 @@ Lexika is also an MCP server, for assistants that cannot run commands: `https://
 ## Help
 
 [lexika.ai/support](https://lexika.ai/support)
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
